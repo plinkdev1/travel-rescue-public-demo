@@ -6,8 +6,7 @@
 
 **Runs on sample data with no account, no keys and no setup. The real backend is not included.**
 
-![version](https://img.shields.io/badge/version-1.0.1-FF5A1F)
-![status](https://img.shields.io/badge/status-proof%20of%20concept-141414)
+![status](https://img.shields.io/badge/status-proof%20of%20concept-FF5A1F)
 ![role](https://img.shields.io/badge/role-Public%20demo-6B6862)
 
 </div>
