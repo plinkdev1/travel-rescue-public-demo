@@ -74,11 +74,8 @@ link in the table below for an inline player.)_
 
 | Demo | What it shows | Hosted |
 |---|---|---|
-| **Operator toolkit** | Operator tools — revenue / data / handbook / theme studio | _(add link)_ |
+| **Operator toolkit** | Operator tools — revenue / data / handbook / theme studio | [`docs/videos/`](../docs/videos/) |
 
 ## 📄 Ownership & license
 
-Proprietary software. Intellectual property is **retained by [Developer]**; **[Client]** holds a
-**perpetual license** to run, modify, and deploy it (see [`LICENSE`](LICENSE)). Your deployment, data,
-keys, and branding are yours. The builder's involvement ends at handover; ongoing support is a separate,
-optional contract. Full statement: [`docs/OWNERSHIP.md`](docs/OWNERSHIP.md).
+© 2026 plinkdev1. All rights reserved — shared for evaluation only; see [`LICENSE`](../LICENSE).
