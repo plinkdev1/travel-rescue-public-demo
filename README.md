@@ -1,139 +1,125 @@
 <div align="center">
 
-# 🧳 Travel Rescue — Live Demo & Full Ecosystem Preview
+<img src="./docs/brand/readme-banner.jpg" alt="Travel Rescue — Try it in your browser" width="100%" />
 
-**On-demand rental of pre-packed emergency "rescue kits" for travellers who lose access to their belongings** — the inverse of left-luggage. This repo is an **interactive, in-browser demo** of the customer app, plus a visual preview of the complete white-label ecosystem.
+# Travel Rescue · Public demo
 
-![Demo](https://img.shields.io/badge/build-interactive%20demo-4F46E5)
-![Setup](https://img.shields.io/badge/setup-none-4F46E5)
-![Browser](https://img.shields.io/badge/runs-100%25%20in%20your%20browser-4F46E5)
-![Stack](https://img.shields.io/badge/stack-React%20·%20TypeScript%20·%20Tailwind-4F46E5)
-![i18n](https://img.shields.io/badge/i18n-16%20languages%20·%20RTL-4F46E5)
-![Ecosystem](https://img.shields.io/badge/ecosystem-7%20apps%20·%2060%2B%20screens%20%26%20tools-4F46E5)
+**Runs on sample data with no account, no keys and no setup. The real backend is not included.**
+
+![status](https://img.shields.io/badge/status-proof%20of%20concept-FF5A1F)
+![role](https://img.shields.io/badge/role-Public%20demo-6B6862)
+
+<a href="#the-idea-in-one-minute">The idea</a> · <a href="#the-storefront">The storefront</a> · <a href="#what-this-repository-is">This repository</a> · <a href="#the-full-product">The full product</a> · <a href="#ownership">Ownership</a>
 
 </div>
 
-> Runs entirely in your browser on **sample data** — no accounts, no keys, no setup. The real-time
-> backend that powers the live product is **proprietary and not included in this public repo**.
+> [!NOTE]
+> **This is a proof of concept**, built end to end by one developer to show product and
+> engineering range: 8 apps on one real-time backend, white-label from day one, in
+> two brand editions. It is not a launched company. Cities, prices, reviews and brands on
+> screen are samples.
 
----
+## The idea in one minute
 
-## What is this?
+**The problem.** Millions of bags go astray every year, and the traveller standing at an
+empty carousel has the same problem every time: nothing to wear tonight, nothing to brush
+their teeth with, and a day of shopping ahead of them. The cause varies — the airline lost
+it, it was stolen while they looked the other way, it went over the side of a boat — the
+moment doesn't.
 
-Travel Rescue is a **white-label, multi-sided marketplace**. A traveller who's lost access to their
-belongings rents a **pre-packed rescue kit** — clothing, essentials, a bag — from a network of
-**trusted rescue points and agents**, picks it up or has it delivered, then returns it **sealed**.
-Operators run the whole thing from an admin console; couriers move kits; service partners inspect and
-recirculate them. Every kit is tracked through a **sealed custody chain** end-to-end.
+**The answer.** A sealed, ready-packed rescue kit — clothes in their size, new toiletries,
+a charger, a bag — waiting at a café, hotel or locker nearby, or delivered, in about twenty
+minutes. When the luggage turns up, they reseal the kit and drop it at any point and the
+deposit comes back. Or they keep it and pay its full value. Nobody has to decide at the
+worst moment of their trip.
 
-This public repo lets you **try the customer app** in your browser and **see every surface** of the
-platform through screenshots and walkthroughs.
+**Why it can work.** Brands pay for a place in the kits, tier by tier — a captive,
+high-intent customer opening their product at exactly the moment they need it. And the hard
+part, a network of lockers and partner shops in every city, already exists: a luggage-storage
+network could carry the kits on shelves it already has, for the same travellers.
 
-## ⚡ Run it
+## The storefront
 
-The **customer app** is a prebuilt, fully-mocked bundle — just serve it:
+The Travel Rescue website — how a traveller first meets the product. Four kit tiers, a booking flow
+in the commerce style, built for phones first.
+
+| Home | Four kit tiers |
+|:---:|:---:|
+| <img src="./docs/brand/site-home.png" width="420" alt="Travel Rescue home page" /> | <img src="./docs/brand/site-kits.png" width="420" alt="Travel Rescue kit tiers: Essentials, Comfort, Premium, Luxury" /> |
+| **A kit page** | **On a phone** |
+| <img src="./docs/brand/site-kit-page.png" width="420" alt="Travel Rescue Luxury Kit page" /> | <img src="./docs/brand/site-phone.png" width="200" alt="Travel Rescue home page on a phone" /> |
+
+## What this repository is
+
+A demonstration you can run in your own browser: the traveller's app, the marketing website and
+the operator toolkit, on sample data — no account, no keys, no setup. Screenshots of the other
+apps are below. The real-time backend that powers the live product is private and is not in
+this repository.
+
+## Run it
 
 ```bash
-npm start            # → http://localhost:8080/
+npm start            # the traveller's app → http://localhost:8080/
 ```
 
-The two included **web tools** run with their dev server:
-
 ```bash
-cd website           # or: operator-toolkit
+cd website           # or: cd operator-toolkit
 npm install
-npm run dev          # open the printed localhost URL
+npm run dev          # open the printed address
 ```
 
-Everything runs offline on sample data — the only network request is cosmetic map tiles.
+Everything runs on sample data; the only network requests are map tiles.
 
-## 📱 The customer app
+## The traveller's app
 
-| Nearby rescue points | Rescue point | Pick dates | Booking |
+| Nearby rescue points | A rescue point | Choose dates | Booking |
 |:-:|:-:|:-:|:-:|
-| <img src="docs/screenshots/customer-home.png" width="190"> | <img src="docs/screenshots/customer-spot.png" width="190"> | <img src="docs/screenshots/customer-dates.png" width="190"> | <img src="docs/screenshots/customer-booking.png" width="190"> |
-| **Sealed-custody tracking** | **Rate your trip** | **Notifications** | **16 languages · RTL** |
-| <img src="docs/screenshots/customer-track.png" width="190"> | <img src="docs/screenshots/customer-rate.png" width="190"> | <img src="docs/screenshots/customer-notifications.png" width="190"> | <img src="docs/screenshots/customer-languages.png" width="190"> |
+| <img src="docs/screenshots/customer-home.png" width="190" alt="Map of nearby rescue points"> | <img src="docs/screenshots/customer-spot.png" width="190" alt="A rescue point"> | <img src="docs/screenshots/customer-dates.png" width="190" alt="Choose dates"> | <img src="docs/screenshots/customer-booking.png" width="190" alt="Booking"> |
+| **Follow the sealed kit** | **Rate it** | **Notifications** | **16 languages** |
+| <img src="docs/screenshots/customer-track.png" width="190" alt="Custody and seal trail"> | <img src="docs/screenshots/customer-rate.png" width="190" alt="Rating"> | <img src="docs/screenshots/customer-notifications.png" width="190" alt="Notifications"> | <img src="docs/screenshots/customer-languages.png" width="190" alt="Language picker"> |
 
-Browse nearby points on a live map, **build a kit** (tier · size · how you get it — renting or keeping
-each piece, with auto-buyout and optional Kit Protection), check out, and **track the sealed kit**
-with a full custody & seal trail. Plus bookings, ratings, notifications, and 16 languages (incl. RTL).
+Browse rescue points on a live map, build a kit (tier, size, how you get it, renting or keeping
+each piece), check out, and follow the sealed kit through every hand-over.
 
-## 🎬 Video walkthroughs
+## The other apps
 
-Short screen recordings in [`docs/videos/`](docs/videos/):
+**Rescue points** — hand-overs and returns with a seal check, walk-in rentals for someone who
+lost their phone too, earnings.
 
-- **Customer app** — [`docs/videos/customer-walkthrough.webm`](docs/videos/customer-walkthrough.webm)
-- **Marketing website** — [`docs/videos/website-walkthrough.webm`](docs/videos/website-walkthrough.webm)
-- **Operator toolkit** — [`docs/videos/toolkit-walkthrough.webm`](docs/videos/toolkit-walkthrough.webm)
+<img src="docs/screenshots/partner-queue.png" width="190" alt="Rescue point queue"> <img src="docs/screenshots/partner-job.png" width="190" alt="Hand-over"> <img src="docs/screenshots/partner-walkin.png" width="190" alt="Walk-in rental">
 
-## 🌐 The full Travel Rescue ecosystem
+**Couriers** — delivery and return legs, navigation, live location, pay per leg.
 
-Seven apps share one real-time platform. Three run here (the customer app + the two web tools); the
-rest are previewed below.
+<img src="docs/screenshots/driver-queue.png" width="190" alt="Available legs"> <img src="docs/screenshots/driver-leg.png" width="190" alt="A leg"> <img src="docs/screenshots/driver-earnings.png" width="190" alt="Earnings">
 
-### 🧳 Customer app — *~14 screens*
-Onboarding → map → build-a-kit → checkout → sealed-custody tracking → bookings, profile, notifications. *(Runnable here.)*
+**Servicers** — inspect returned kits, launder, repair or retire, reseal.
 
-### 🤝 Partner / agent app — *~8 screens*
-The node-operator station: accept jobs, **sealed dispense & receive**, walk-in (phone-less) rentals, earnings.
+<img src="docs/screenshots/servicer-queue.png" width="190" alt="Returned kits"> <img src="docs/screenshots/servicer-job.png" width="190" alt="Inspection"> <img src="docs/screenshots/servicer-earnings.png" width="190" alt="Earnings">
 
-<img src="docs/screenshots/partner-queue.png" width="190"> <img src="docs/screenshots/partner-job.png" width="190"> <img src="docs/screenshots/partner-walkin.png" width="190">
+**Admin and brand console** — reservations, fees and payouts, payments, white-label theme,
+brand portal, markets, roles.
 
-### 🧼 Servicer app — *~5 screens*
-Quality-control inspection of returned sealed kits, outcomes (launder / recycle / dispose / return-to-brand), servicing earnings.
-
-<img src="docs/screenshots/servicer-queue.png" width="190"> <img src="docs/screenshots/servicer-job.png" width="190"> <img src="docs/screenshots/servicer-earnings.png" width="190">
-
-### 🚚 Driver app — *~6 screens*
-Delivery & pickup legs, navigation, live location, per-leg earnings.
-
-<img src="docs/screenshots/driver-queue.png" width="190"> <img src="docs/screenshots/driver-leg.png" width="190"> <img src="docs/screenshots/driver-earnings.png" width="190">
-
-### 🛠️ Admin / operator console — *~18 screens*
-Reservations, fees & payouts, payments, white-label theming, brand portal, markets, roles (RBAC), audit, and the v2 consoles (nodes, catalogue, custody, protection, deployment).
-
-| <img src="docs/screenshots/admin-overview.png" width="410"> | <img src="docs/screenshots/admin-reservations.png" width="410"> |
+| <img src="docs/screenshots/admin-overview.png" width="410" alt="Overview"> | <img src="docs/screenshots/admin-reservations.png" width="410" alt="Reservations"> |
 |:-:|:-:|
-| <img src="docs/screenshots/admin-fees.png" width="410"> | <img src="docs/screenshots/admin-white-label.png" width="410"> |
+| <img src="docs/screenshots/admin-fees.png" width="410" alt="Fees and payouts"> | <img src="docs/screenshots/admin-white-label.png" width="410" alt="White-label theme"> |
 
-### 🌐 Marketing website — *~8 sections*  *(Runnable here.)*
-| <img src="docs/screenshots/website-hero.png" width="410"> | <img src="docs/screenshots/website-kits.png" width="410"> |
+**Operator toolkit** — revenue planner, data importer, handbook generator, theme studio (runs here).
+
+| <img src="docs/screenshots/toolkit-revenue.png" width="410" alt="Revenue planner"> | <img src="docs/screenshots/toolkit-theme.png" width="410" alt="Theme studio"> |
 |:-:|:-:|
 
-### 🧰 Operator toolkit — *4 browser tools*  *(Runnable here.)*
-Revenue estimator, data importer, ops-handbook generator, theme studio.
+Short screen recordings are in [`docs/videos/`](docs/videos/).
 
-| <img src="docs/screenshots/toolkit-revenue.png" width="410"> | <img src="docs/screenshots/toolkit-theme.png" width="410"> |
-|:-:|:-:|
+## The full product
 
-### ⚙️ The shared backend
-A single real-time backend powers the live ecosystem — authentication, the reservation & **sealed-custody**
-lifecycle, modular pricing, the multi-party **fee & payout** engine, notifications, and white-label
-theming. It is **proprietary and not included in this public repo.**
+The live product is eight apps on one real-time backend: the traveller's app you can try here,
+an app for rescue points (cafés, hotels, lockers), a courier app, a servicing app for returned
+kits, an admin and brand console, an internal operations console, an operator toolkit and the
+marketing website — in two brand editions. Their source and backend are private.
 
-## ✨ The ecosystem at a glance
+## Ownership
 
-| App | What it does | In this repo |
-|---|---|---|
-| 🧳 Customer | Rent & track a rescue kit | ✅ interactive |
-| 🌐 Website | White-label marketing funnel | ✅ source |
-| 🧰 Operator toolkit | Revenue / data / handbook / theme tools | ✅ source |
-| 🤝 Partner / agent | Node-operator station | 📸 preview |
-| 🧼 Servicer | Quality-control & recirculation | 📸 preview |
-| 🚚 Driver | Delivery & pickup legs | 📸 preview |
-| 🛠️ Admin | Operator console | 📸 preview |
-
-## 🚀 What you inherit — the complete white-label ecosystem
-
-This demo is the tip of a complete, brandable platform. Full ownership includes the **entire
-front-end suite**, the **proprietary real-time backend**, and a perpetual license to run, modify, and
-deploy it under **your own brand, domains, and markets** — multi-currency, multi-language, white-label
-to the core. Contact **[Developer contact]** to discuss licensing.
-
-## License
-
-Proprietary — see [`LICENSE`](LICENSE). Provided for evaluation only. Sample brands (Núa Basics, Vesta,
-Lumen Care) are fictional; no third-party trademarks are included.
-
-<div align="center"><sub>Travel Rescue — public demonstration build · fictional sample data · not for production use.</sub></div>
+© 2026 [plinkdev1](https://github.com/plinkdev1). All rights reserved. Shared for evaluation as a proof of concept;
+no licence to use, copy or deploy it is granted without written permission. Brand names inside
+the kits are fictional stand-ins. Payment-scheme and other third-party marks belong to their
+owners and appear only to show accepted payment methods.
