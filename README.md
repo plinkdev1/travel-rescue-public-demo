@@ -9,6 +9,8 @@
 ![status](https://img.shields.io/badge/status-proof%20of%20concept-FF5A1F)
 ![role](https://img.shields.io/badge/role-Public%20demo-6B6862)
 
+<a href="#the-idea-in-one-minute">The idea</a> · <a href="#the-storefront">The storefront</a> · <a href="#what-this-repository-is">This repository</a> · <a href="#the-full-product">The full product</a> · <a href="#ownership">Ownership</a>
+
 </div>
 
 > [!NOTE]
@@ -35,6 +37,17 @@ worst moment of their trip.
 high-intent customer opening their product at exactly the moment they need it. And the hard
 part, a network of lockers and partner shops in every city, already exists: a luggage-storage
 network could carry the kits on shelves it already has, for the same travellers.
+
+## The storefront
+
+The Travel Rescue website — how a traveller first meets the product. Four kit tiers, a booking flow
+in the commerce style, built for phones first.
+
+| Home | Four kit tiers |
+|:---:|:---:|
+| <img src="./docs/brand/site-home.png" width="420" alt="Travel Rescue home page" /> | <img src="./docs/brand/site-kits.png" width="420" alt="Travel Rescue kit tiers: Essentials, Comfort, Premium, Luxury" /> |
+| **A kit page** | **On a phone** |
+| <img src="./docs/brand/site-kit-page.png" width="420" alt="Travel Rescue Luxury Kit page" /> | <img src="./docs/brand/site-phone.png" width="200" alt="Travel Rescue home page on a phone" /> |
 
 ## What this repository is
 
